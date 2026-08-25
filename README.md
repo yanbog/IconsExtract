@@ -1,3 +1,5 @@
+
+
 # IconsExtract v1.47
 
 Copyright (c) 2003 - 2010 Nir Sofer
@@ -243,7 +245,7 @@ source file
 The file containing the icons you want to extract
 
 save folder
-The destination folder the save the extracted icons/cursors
+The destination folder to save the extracted icons/cursors
 
 -icons
 Specify this option if you want to extract the icons from the file.
@@ -341,4 +343,4 @@ Chinese Traditional |	Sophina Liu|	29/08/2010
 Chinese Traditional |	Mido|	05/08/2008	 
 Thai|	ประสิทธิ์ แคภูเขียว|	25/03/2008	 
 Turkish|	Selchuk Dursun|	22/08/2016	 
-Valencian|	vjatv|	29/06/2005	 
+Valencian|	vjatv|	29/06/2005
